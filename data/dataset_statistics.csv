@@ -1,0 +1,9 @@
+Category,N,Avg_Chars,Min_Chars,Max_Chars
+Administrative Request,88,50,10,500
+Initial Symptom Inquiry,1193,55,10,382
+Post-diagnosis Follow-up,637,64,10,494
+Prescription Renewal,1002,33,10,264
+Rehabilitation Guidance,453,77,10,487
+Specific Provider Access,46,44,11,165
+Test Report Interpretation,1121,45,10,309
+Test Scheduling & Ordering,274,35,10,352
